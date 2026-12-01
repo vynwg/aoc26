@@ -1,0 +1,3 @@
+[submodule "vlang"]
+	path = vlang
+	url = https://github.com/vlang/v
